@@ -1,0 +1,53 @@
+body {
+    background: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+.sidebar {
+    background: #172554;
+    min-height: 100vh;
+}
+
+.sidebar .nav-link {
+    color: #dbeafe;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 5px;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background: #2563eb;
+    color: white;
+}
+
+.card {
+    border: 0;
+    border-radius: 10px;
+}
+
+.table th {
+    white-space: nowrap;
+}
+
+@media (max-width: 767px) {
+    .sidebar {
+        min-height: auto;
+    }
+}
+
+main {
+    min-width: 0;
+}
+
+.card {
+    min-width: 0;
+}
+
+.table-responsive {
+    width: 100%;
+}
+
+.table td {
+    vertical-align: middle;
+}
